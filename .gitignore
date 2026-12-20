@@ -1,1 +1,10 @@
-
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+.env
+exports/
+*.xlsx
+.claude/
+.mcp.json
