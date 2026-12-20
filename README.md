@@ -17,8 +17,8 @@ used by PlanSwift 9 and 10). PlanSwift is launched automatically if it is not al
 ## Install
 
 ```powershell
-git clone https://github.com/<your-account>/planswift-mcp.git
-cd planswift-mcp
+git clone https://github.com/QuaKekO/Planswift_MCP.git
+cd Planswift_MCP
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
@@ -80,4 +80,4 @@ and will modify it temporarily.
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the author.
+Released under the MIT License. See the LICENSE file.
